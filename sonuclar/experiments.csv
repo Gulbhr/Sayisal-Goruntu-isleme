@@ -1,0 +1,33 @@
+experiment_id,kategori,yontem,yogunluk,filtre,segmentasyon,morfoloji,parametreler,ortalama_tahmin,MAE,RMSE
+E01,Alan eşiği,Minimum alan 1,Orijinal,Yok,Otsu,Yok,minimum_area=1,867.6,844.8,857.07
+E02,Alan eşiği,Minimum alan 25,Orijinal,Yok,Otsu,Yok,minimum_area=25,28.8,8.0,8.61
+E03,Alan eşiği,Minimum alan 50,Orijinal,Yok,Otsu,Yok,minimum_area=50,18.6,4.2,5.78
+E04,Alan eşiği,Minimum alan 100,Orijinal,Yok,Otsu,Yok,minimum_area=100,14.8,8.0,8.52
+E05,Alan eşiği,Minimum alan 200,Orijinal,Yok,Otsu,Yok,minimum_area=200,12.8,10.0,10.42
+E06,Alan eşiği,Minimum alan 400,Orijinal,Yok,Otsu,Yok,minimum_area=400,11.3,11.5,11.88
+E07,Alan eşiği,Minimum alan 800,Orijinal,Yok,Otsu,Yok,minimum_area=800,10.9,11.9,12.18
+E08,Yumuşatma filtresi,Gaussian 3x3,Orijinal,Gaussian 3x3,Otsu,Yok,minimum_area=50,19.0,4.4,6.39
+E09,Yumuşatma filtresi,Gaussian 5x5,Orijinal,Gaussian 5x5,Otsu,Yok,minimum_area=50,17.7,5.5,6.76
+E10,Yumuşatma filtresi,Median 3x3,Orijinal,Median 3x3,Otsu,Yok,minimum_area=50,19.4,4.8,5.97
+E11,Morfoloji,Morfoloji yok,Orijinal,Median 3x3,Otsu,Morfoloji yok,minimum_area=50,19.4,4.8,5.97
+E12,Morfoloji,Opening 3x3,Orijinal,Median 3x3,Otsu,Opening 3x3,minimum_area=50,19.8,5.8,6.74
+E13,Morfoloji,Opening 5x5,Orijinal,Median 3x3,Otsu,Opening 5x5,minimum_area=50,16.5,6.9,7.41
+E14,Morfoloji,Closing 3x3,Orijinal,Median 3x3,Otsu,Closing 3x3,minimum_area=50,18.1,4.7,5.56
+E15,Morfoloji,Opening sonra closing 3x3,Orijinal,Median 3x3,Otsu,Opening sonra closing 3x3,minimum_area=50,17.2,6.8,7.73
+E16,Morfoloji,Closing sonra opening 3x3,Orijinal,Median 3x3,Otsu,Closing sonra opening 3x3,minimum_area=50,19.1,5.1,5.86
+E17,Yoğunluk dönüşümü,Orijinal,Orijinal,Yok,Otsu,Yok,minimum_area=50,19.4,4.2,5.85
+E18,Yoğunluk dönüşümü,Contrast stretching (1–99%),Contrast stretching (1–99%),Yok,Otsu,Yok,minimum_area=50,19.5,3.9,4.81
+E19,Yoğunluk dönüşümü,Histogram equalization,Histogram equalization,Yok,Otsu,Yok,minimum_area=50,449.4,426.6,442.4
+E20,Yoğunluk dönüşümü,CLAHE (clip_limit=0.01),CLAHE (clip_limit=0.01),Yok,Otsu,Yok,minimum_area=50,20.6,2.6,3.07
+E21,Segmentasyon,Fixed T=25,Orijinal,Yok,Fixed T=25,Yok,minimum_area=50,19.2,4.2,4.9
+E22,Segmentasyon,Fixed T=34,Orijinal,Yok,Fixed T=34,Yok,minimum_area=50,16.5,6.7,7.75
+E23,Segmentasyon,Fixed T=45,Orijinal,Yok,Fixed T=45,Yok,minimum_area=50,11.9,10.9,11.36
+E24,Segmentasyon,Otsu,Orijinal,Yok,Otsu,Yok,minimum_area=50,18.6,4.2,5.78
+E25,Segmentasyon,Adaptive Gaussian 51x51,Orijinal,Yok,Adaptive Gaussian 51x51,Yok,minimum_area=50,516.2,493.4,505.92
+E26,Keskinleştirme,Orijinal,Orijinal,Orijinal,Otsu,Yok,Otsu; minimum_area=50,18.6,4.2,5.78
+E27,Keskinleştirme,Sharpen 3x3,Orijinal,Sharpen 3x3,Otsu,Yok,Otsu; minimum_area=50,21.9,6.5,7.15
+E28,Erosion/Dilation,Morfoloji yok,Orijinal,Yok,Otsu,Morfoloji yok,Otsu; minimum_area=50,18.6,4.2,5.78
+E29,Erosion/Dilation,Erosion 3x3,Orijinal,Yok,Otsu,Erosion 3x3,Otsu; minimum_area=50,16.0,7.6,8.43
+E30,Erosion/Dilation,Erosion 5x5,Orijinal,Yok,Otsu,Erosion 5x5,Otsu; minimum_area=50,10.2,12.6,13.21
+E31,Erosion/Dilation,Dilation 3x3,Orijinal,Yok,Otsu,Dilation 3x3,Otsu; minimum_area=50,23.3,3.5,3.83
+E32,Erosion/Dilation,Dilation 5x5,Orijinal,Yok,Otsu,Dilation 5x5,Otsu; minimum_area=50,21.0,3.6,4.0
